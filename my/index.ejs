@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>qura post</h1>
+    <%for(let i of posts){%>
+        <div class="posts">
+            <h3 class="name" ><%=i.name%></h3>
+            <p class="content"><%=i.content%></p>
+
+
+            <a href="http://localhost:3000/posts/<%=i.id%>">see in detail</a>
+            <a href="http://localhost:3000/posts/<%=i.id%>/edit">edit</a>
+            <form method="post" action="/posts/<%=i.id%>?_method=DELETE">
+                <button>delete</button>
+            </form>
+        </div>
+        
+        <%}%>
+        <br><br>
+        <a href="http://localhost:3000/posts/new">create new post</a>
+
+
+</body>
+</html>

@@ -1,0 +1,19 @@
+*{
+    margin:10px 0 0 10px;
+}
+.posts{
+    height: 100px;
+    width: 100vw;
+    border: 3px solid black;
+    background-color: pink;
+
+}
+form{
+    background-color:pink;
+}
+a{
+    height: 20px;
+    width: 30px;
+    background-color:lightseagreen;
+    color: white;
+}
